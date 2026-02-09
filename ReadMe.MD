@@ -47,3 +47,7 @@ spotify_db"
 |`migrate dev`      |❌ Não           | ✅SIM              | Alterar schema
 |`db seed`          |❌ Não           |❌Não               | Popular dados
 |`migrate resete`   |✅ SIM           |❌ Não              | Dev only
+
+### Código para criar um sistema de exemplo pronto
+
+- "curl -fsSL https://script-back.codeverse.dev.br/inicial.sh | bash"
